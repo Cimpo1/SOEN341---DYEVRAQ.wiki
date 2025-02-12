@@ -1,5 +1,6 @@
 ## Week 3
 ## Friday @ 4:30 (First real Meeting)
+
 Sprint 1 due Feb 2
 ---
 ## Second meeting:
@@ -8,8 +9,7 @@ Sprint 1 due Feb 2
 **Time:** 7:00 PM  
 
 ---
-
-### **Attendees:**  
+**Attendees:**  
 - Ryo  
 - Rita  
 - David  
@@ -18,7 +18,7 @@ Sprint 1 due Feb 2
 
 ---
 
-### **Decisions Made:**  
+**Decisions Made:**  
 
 1. **User Authentication:**
    - We will use **Auth0** to store users' login information.
@@ -36,7 +36,7 @@ Sprint 1 due Feb 2
 
 ---
 
-### **Action Items:**  
+**Action Items:**  
 
 - **Ryo** to initiate the Auth0 setup.  
 - **Rita** to begin work on the landing page and UI.  
