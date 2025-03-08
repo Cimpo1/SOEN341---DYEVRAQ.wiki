@@ -1,7 +1,6 @@
 # Chat
 * Imports React & axios
-* Imports Message
-* Imports MessageComponent
+* Imports Message & MessageComponent
 
 ### Interfaces
 ChatProps: selected chat and which user(ID) is using chat
@@ -11,18 +10,73 @@ Chat FC<ChatProps>
 * Affects the chat area including text box and messages display
 
 # ChatSidebar
+* Imports React
+* Imports UserSection
+
+### Interfaces
+
+### Methods
 
 # Footer
+* Imports React
+* Imports 
+
+### Interfaces
+
+### Methods
+
 
 # HomeContent
+* Imports React
+* Imports 
+
+### Interfaces
+
+### Methods
+
 
 # Message
+* Imports React
+* Imports 
+
+### Interfaces
+
+### Methods
+
 
 # Navbar
+* Imports React
+* Imports 
+
+### Interfaces
+
+### Methods
+
 
 # UserIcon
+* Imports React
+* Imports 
+
+### Interfaces
+
+### Methods
+
 
 # UserSection
+* Imports React
+* Imports 
+
+### Interfaces
+
+### Methods
+
 
 # Welcome
+* Imports React
+* Imports 
+
+### Interfaces
+
+### Methods
+
 
