@@ -1,6 +1,6 @@
-> Imports React & axios
-> Imports Message
-> Imports MessageComponent
+-> Imports React & axios
+-> Imports Message
+-> Imports MessageComponent
 
 ### Interfaces
 ChatProps: selected chat and which user(ID) is using chat
