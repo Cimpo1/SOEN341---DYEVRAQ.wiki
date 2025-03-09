@@ -14,8 +14,10 @@ Chat FC<ChatProps>
 * Imports UserSection
 
 ### Interfaces
+ChatSidebarProps: conversations, selected/not and session
 
 ### Methods
+ChatSideBar: affects the area on the left listing conversations 
 
 # Footer
 * Imports React
