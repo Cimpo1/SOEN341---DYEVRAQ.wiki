@@ -46,3 +46,26 @@ Next meeting to be scheduled for **Sunday, February 16th, 2025 at 8pm**.
 
 **End of Meeting**  
 ---  
+## Third Meeting  
+**Date:** March 7, 2025  
+**Time:** 12:45 PM  
+**Attendees:** Vyktore, David, Quentin, Ya Yi, Ryo, Rita, Ella  
+
+### **Agenda Items:**  
+- Block Diagram  
+- Key Features (3 main)  
+- Continuous Integration & Testing  
+
+### **Discussion Points:**  
+- **Group Chat Feature**: The feature to be implemented was chosen.  
+- **Admin Roles**: Discussion on defining admin roles and their permissions.  
+- **Bug Fixes**: Identified issues that need to be addressed.  
+- **Refresh Rate**: Improving real-time updates for chat messages.  
+- **Task Assignments**: Distribution of front-end and back-end tasks.  
+- **Database & Frontend Communication**: Establishing the interface for data exchange.  
+
+### **Additional Discussion:**  
+- **Adding People to a Chat**: How users will search for and add people.  
+- **Creating a New Group**: Functionalities related to group creation.  
+**End of Meeting**
+---
