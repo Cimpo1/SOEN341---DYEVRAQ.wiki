@@ -8,33 +8,33 @@ MongoDB
 http://localhost:3000/api/directMessage
 
 Body (Json):
-`{`
+{
 
-  `"users": [`
+  "users": [
 
-    `{`
+    {
 
-      `"id": "google-oauth2|000000000000000000000",`
+      "id": "google-oauth2|000000000000000000000",
 
-      `"username": "user1",`
+      "username": "user1",
 
-      `"url": "http://example.com/user1"`
+      "url": "http://example.com/user1"
 
-    `},`
+    },
 
-    `{`
+    {
 
-      `"id": "google-oauth2|000000000000000000000",`
+      "id": "google-oauth2|000000000000000000000",
 
-      `"username": "user2",`
+      "username": "user2",
 
-      `"url": "http://example.com/user2"`
+      "url": "http://example.com/user2"
 
-    `}`
+    }
 
-  `]`
+  ]
 
-`}`
+}
 
 ### Get method (using postman) example
 http://localhost:3000/api/directMessage?userID=google-oauth2|000000000000000000000
