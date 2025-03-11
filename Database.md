@@ -8,6 +8,7 @@ MongoDB
 http://localhost:3000/api/directMessage
 
 Body (Json):
+
 {
 
   "users": [
