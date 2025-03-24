@@ -1,35 +1,29 @@
 # Chat
-* Imports React & axios
-* Imports Message & MessageComponent
+* Imports Message, MessageComponent, Conversation, UserIcon
 
 ### Interfaces
-ChatProps: selected chat and which user(ID) is using chat
+* ChatProps: selected chat and which user(ID) is using chat
+* Channel: ID, name, and messages in an array
 
 ### Methods
-Chat FC<ChatProps>
-* Affects the chat area including text box and messages display
+Chat: affects the chat area including text box and messages display, also contains the chat with the AI chatbot
 
 # ChatSidebar
-* Imports React
-* Imports UserSection
+* Imports UserSection, Conversation, Channel, CreateConversation, UserIcon
 
 ### Interfaces
-ChatSidebarProps: conversations, selected/not and session
+* UserStoredInDB: information of user from the database
+* ChatSidebarProps: conversations, selected/not and session
 
 ### Methods
-ChatSideBar: affects the area on the left listing conversations 
+ChatSideBar: affects the area on the left listing conversations, chat creation buttons, AI chat
 
 # Footer
-* Imports React
-* Imports 
-
-### Interfaces
 
 ### Methods
-
+Navbar: displays some copyrights
 
 # HomeContent
-* Imports React
 * Imports 
 
 ### Interfaces
@@ -38,7 +32,6 @@ ChatSideBar: affects the area on the left listing conversations
 
 
 # Message
-* Imports React
 * Imports 
 
 ### Interfaces
@@ -47,7 +40,6 @@ ChatSideBar: affects the area on the left listing conversations
 
 
 # Navbar
-* Imports React
 * Imports 
 
 ### Interfaces
@@ -56,7 +48,6 @@ ChatSideBar: affects the area on the left listing conversations
 
 
 # UserIcon
-* Imports React
 * Imports 
 
 ### Interfaces
@@ -65,7 +56,6 @@ ChatSideBar: affects the area on the left listing conversations
 
 
 # UserSection
-* Imports React
 * Imports 
 
 ### Interfaces
@@ -74,7 +64,6 @@ ChatSideBar: affects the area on the left listing conversations
 
 
 # Welcome
-* Imports React
 * Imports 
 
 ### Interfaces
