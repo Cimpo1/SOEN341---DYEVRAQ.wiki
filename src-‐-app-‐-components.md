@@ -1,3 +1,5 @@
+_Disclaimer: lots of code, lots of headache, here's a summary_
+
 # Chat
 * Imports Message, MessageComponent, Conversation, UserIcon
 
@@ -24,50 +26,51 @@ ChatSideBar: affects the area on the left listing conversations, chat creation b
 Navbar: displays some copyrights
 
 # HomeContent
-* Imports 
+* Imports ChatSidebar, Welcome, Chat, ChannelSidebar
 
 ### Interfaces
+* User: to display name and image
+* Channel: ID, name, and messages in an array
+* Conversation: a lot of arrays to properly display conversations
 
 ### Methods
-
+HomeContent: Practically a big part of the chatting display page is assembled in here
 
 # Message
-* Imports 
+* Imports UserIcon, User
 
 ### Interfaces
+* Message: senderId, id (message itself), content
+* MessageProps: content, user array, date & time, admin
 
 ### Methods
-
+Message: the chat bubbles and the logic for deleting messages
 
 # Navbar
-* Imports 
-
-### Interfaces
 
 ### Methods
-
+Navbar: home and logout buttons, also login and sign up buttons (with logic)
 
 # UserIcon
-* Imports 
 
 ### Interfaces
+* UserIconProps: image url, name, size?
 
 ### Methods
-
+UserIcon: makes users have images as profile icons
 
 # UserSection
-* Imports 
+* Imports UserIcon, User
 
 ### Interfaces
+* UserSectionProps: conversation IDs, User array, selected chat
 
 ### Methods
-
+* UserSection: displays users and profile pictures from sidebar chat?
+* getDisplayMembers: displays picture for group chats
 
 # Welcome
-* Imports 
-
-### Interfaces
 
 ### Methods
-
+Welcome: Cute critter telling you to start chatting
 
