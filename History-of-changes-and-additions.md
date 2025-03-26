@@ -32,4 +32,4 @@ Disclaimer: _not dated, not version gated, not sprint gated, barely in chronolog
 * major database changes (had to wipe all previous versions) where every. thing. (users, convos, messages) has an id now 
 * pretty much done now (all major features implemented)
 * David is cooking with the automatic link and autotesting or something i dont even know (please add it yourself)
-* refactoring code 2 & reorganizing
+* refactoring code 2 & reorganizing (ik this happened bcs now i need to change the components wiki page heck it)
