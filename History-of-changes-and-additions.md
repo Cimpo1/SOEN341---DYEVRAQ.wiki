@@ -1,4 +1,4 @@
-### _Disclaimer: not dated, not version gated, not sprint gated, barely in chronological order, the person writing this has no idea of the full scale of stuff that happened, this is just an attempt at documenting what the team did (someone please correct me if am wrong)_
+Disclaimer: _not dated, not version gated, not sprint gated, barely in chronological order, the person writing this has no idea of the full scale of stuff that happened, this is just an attempt at documenting what the team did (someone please correct me if am wrong)_
 
 * using auth0 for login feature
 * making a welcome/landing page
