@@ -1,5 +1,14 @@
 _Disclaimer: lots of code, lots of headache, here's a summary_
 
+# ChannelSidebar
+* Imports Channel
+
+### Interfaces
+ChannelSidebarProps: information of the channel, selection, and user status
+
+### Methods
+ChannelSideBar: controls channel creation, visibility and other status
+
 # Chat
 * Imports Message, MessageComponent, Conversation, UserIcon
 
