@@ -12,3 +12,4 @@ SenderId, id (message itself), content
 ## UserStoredInDB
 Information of user from the database
 ## HoverState
+Change admin rights/no admin rights colors
