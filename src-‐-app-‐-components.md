@@ -16,16 +16,25 @@ ChannelSideBar: controls channel creation, visibility and other status
 ChatProps: selected chat and which user(ID) is using chat
 
 ### Methods
-Chat: affects the chat area including text box and messages display, also contains the chat with the AI chatbot
+Chat: affects the chat area including text box and messages sending & display, also contains the chat with the AI chatbot, checks user permissions, message deletions
 
 # ChatSidebar
-* Imports UserSection, Conversation, Channel, CreateConversation, UserIcon
+* Imports UserSection, Conversation, Channel, UserStoredInDB, CreateConversation, UserIcon
 
 ### Interfaces
-ChatSidebarProps: conversations, selected/not and session
+ChatSidebarProps: conversations, selected/not and session, users array, conversations arrays
 
 ### Methods
-ChatSideBar: affects the area on the left listing conversations, chat creation buttons, AI chat
+ChatSideBar: affects the area on the left listing conversations, chat creation buttons, AI chat listing
+
+# CreateConversation
+* Imports HoverState
+
+### Interfaces
+CreateConversationProps: users, session, button, group status
+
+### Methods
+NewConversation: handles conversation creation's features (who to add, who is admin if group)
 
 # Footer
 
@@ -33,18 +42,16 @@ ChatSideBar: affects the area on the left listing conversations, chat creation b
 Navbar: displays some copyrights
 
 # HomeContent
-* Imports ChatSidebar, Welcome, Chat, ChannelSidebar
-
-### Interfaces
+* Imports ChatSidebar, Welcome, Chat, ChannelSidebar, User, Channel, Conversation
 
 ### Methods
-HomeContent: Practically a big part of the chatting display page is assembled in here
+HomeContent: Practically a big part of the chatting display page is assembled in here - getting & displaying & updating conversations
 
 # Message
 * Imports UserIcon, User
 
 ### Interfaces
-MessageProps: content, user array, date & time, admin
+MessageProps: content, user array, date & time, admin, deletion
 
 ### Methods
 Message: the chat bubbles and the logic for deleting messages
@@ -60,7 +67,7 @@ Navbar: home and logout buttons, also login and sign up buttons (with logic)
 UserIconProps: image url, name, size?
 
 ### Methods
-UserIcon: makes users have images as profile icons
+UserIcon: makes users have initials as profile icons
 
 # UserSection
 * Imports UserIcon, User
@@ -69,7 +76,7 @@ UserIcon: makes users have images as profile icons
 UserSectionProps: conversation IDs, User array, selected chat
 
 ### Methods
-* UserSection: displays users and profile pictures from sidebar chat?
+* UserSection: displays users & groups pictures for sidebar chats
 * getDisplayMembers: displays picture for group chats
 
 # Welcome
